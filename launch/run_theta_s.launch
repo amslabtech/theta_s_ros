@@ -9,6 +9,9 @@
       <!-- If the above parameters aren't unique, choose the first match: -->
       <param name="index" value="0"/>
 
+      <!-- Frame of the images: theta_s_link in the brushee URDF (brushee_description) -->
+      <param name="frame_id" value="theta_s_link"/>
+
       <!-- Image size and type -->
       <param name="width" value="1280"/>
       <param name="height" value="720"/>
